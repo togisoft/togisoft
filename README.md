@@ -7,6 +7,11 @@
   <img src="https://img.shields.io/badge/Mobile-Flutter%20%7C%20Kotlin-8a2be2?style=for-the-badge" />
 </p>
 
+### 🚀 Currently building
+
+- **[Ployrix Gateway](https://github.com/ployrix/gateway)** — open-source reverse proxy, API gateway and web firewall in Rust (Apache-2.0)
+- **Ployrix** — self-hosted platform for apps, servers and Kubernetes
+
 ---
 
 ## 🧰 Stack
