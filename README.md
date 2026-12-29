@@ -7,6 +7,20 @@
   <img src="https://img.shields.io/badge/Mobile-Flutter%20%7C%20Kotlin-8a2be2?style=for-the-badge" />
 </p>
 
+## ⭐ Ployrix Gateway
+
+Open-source reverse proxy, load balancer, and API gateway written in Rust, with automatic HTTPS, Docker label discovery, and an optional admin panel (currently in beta).
+
+[**View on GitHub**](https://github.com/ployrix/gateway) · [**Documentation**](https://ployrix.com/gateway/) · [**Follow @Ployrix on X**](https://x.com/Ployrix) · [**Good first issues**](https://github.com/ployrix/gateway/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)
+
+## 🛠️ Other work
+
+- **[CodeLungo](https://www.codelungo.com)** — my website.
+- **[Jetpack Compose Country Code Picker](https://github.com/togisoft/jetpack_compose_country_code_picker)** — a country code picker for Android apps built with Jetpack Compose.
+- **[Android Barcode Reader](https://github.com/togisoft/AndroidBarcodeReader)** — read and create barcodes in Android with Kotlin.
+
+---
+
 ### 🚀 Currently building
 
 - **[Ployrix Gateway](https://github.com/ployrix/gateway)** — open-source reverse proxy, API gateway and web firewall in Rust (Apache-2.0)
